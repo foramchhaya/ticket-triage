@@ -1,0 +1,129 @@
+:root {
+    /* Backgrounds */
+    --bg-main: #f5f6fa;
+    --bg-card: #ffffff;
+    --bg-header: #ffffff;
+
+    /* Text colors */
+    --text-main: #2e3a59;
+    --text-muted: #7b7f9e;
+
+    /* Accent colors */
+    --primary: #7367f0;
+    --secondary: #28c76f;
+    --info: #00cfe8;
+    --warning: #ff9f43;
+    --danger: #ea5455;
+
+    /* Shadows */
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    --shadow-dark: 0 4px 20px rgba(0, 0, 0, 0.1);
+
+    /* Border radius */
+    --radius: 12px;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    font-family: "Inter", "Segoe UI", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    background-color: var(--bg-card);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-dark);
+}
+
+.app-header {
+    background-color: var(--bg-header);
+    box-shadow: var(--shadow);
+}
+
+button {
+    border: none;
+    border-radius: var(--radius);
+    padding: 0.5rem 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button.primary {
+    background-color: var(--primary);
+    color: white;
+}
+
+button.primary:hover {
+    background-color: #5a54d1;
+}
+
+.table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 10px;
+}
+
+.table th,
+.table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+
+.table tbody tr {
+    background-color: var(--bg-card);
+    box-shadow: var(--shadow);
+    border-radius: var(--radius);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.table tbody tr td {
+    display: inline-block;
+    width: 23%;
+}
+
+.flex {
+    display: flex;
+}
+
+.justify-space-between {
+    justify-content: space-between;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+.tickets-page,
+.dashboard,
+.ticket-detail {
+    padding: 0 30px 30px;
+}
+
+.mr-2 {
+    margin-right: 10px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
